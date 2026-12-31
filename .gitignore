@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+build/
+*.jks
+*.apk
+*.log
+android/
+ios/
+*.zip
+ 
+.env
+.env.*
+!.env.example
+*.idsig
+FixMate-Expo58.png
